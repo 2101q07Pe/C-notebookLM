@@ -1,5 +1,5 @@
 # C-notebookLM
-projeto sobre a criação de um NotebookLM sobre o aprendizado de um tema especifico,o tema escolhido por mim foi um que ensine sobre os conceitos da linguagem de programação C++
+Projeto sobre a criação de um NotebookLM sobre o aprendizado de um tema especifico,o tema escolhido por mim foi um que ensine sobre os conceitos da linguagem de programação C++
 
 ● Objetivos
 
@@ -31,6 +31,7 @@ Para tentar ser o mais claro mas com o mínimo de palavras possível, utilizei u
 Mas como tudo, não ficou perfeito a primeira vista como eu havia imaginado, observei duas dificuldades mas que são possíveis de resolver com mais clareza ou uma adição de prompt, primeiro que ficou resumido do jeito que pedi porém até demais, segundamente eu peguei sites em ingles para ter mais abrangência no resultado, oque resultou em uma resposta feita em português mas o relatório acabou saindo em inglês, esse segundo erro foi esperado e por mim particularmente aceitável pois entendo a língua.
 
 
+<img width="721" height="307" alt="awsssss" src="https://github.com/user-attachments/assets/a93cb09c-0ae3-4e60-9b89-f88ef0764805" />
 
 
 
